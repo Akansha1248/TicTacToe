@@ -39,7 +39,7 @@ h1 {
 
 .cell.taken {
   cursor: not-allowed;
-  color: #111;
+  color: #d35151;
 }
 
 #status {
